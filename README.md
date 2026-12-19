@@ -5,14 +5,14 @@ OpenShift Serverless by day.<br />
 Tekton maintainer by night.
 
 ### Activity
-📊 9076 contributions | 🤝 77 repos | 📋 61 issues | ✅ 111 PRs | 🔍 290 reviews
+📊 9099 contributions | 🤝 77 repos | 📋 61 issues | ✅ 111 PRs | 🔍 290 reviews
 
 ### Recent
 
 **Pull Requests**
+- SRVOCF-1293: Create .tmp dir for vitest on make prepare [`faas-console-plugin#340 ↗`](https://github.com/openshift/faas-console-plugin/pull/340) 🔄
 - OCPBUGS-112062: fix: use native gRPC probes for CatalogSource pods [release-4.22] [`operator-framework-olm#1356 ↗`](https://github.com/openshift/operator-framework-olm/pull/1356) 🔄
 - OCPBUGS-84521: set terminationMessagePolicy on kube-rbac-proxy [`cluster-machine-approver#307 ↗`](https://github.com/openshift/cluster-machine-approver/pull/307) 🔄
-- SRVOCF-1249: Add knowledge transfer deck and process docs [`faas-console-plugin#284 ↗`](https://github.com/openshift/faas-console-plugin/pull/284) ✅
 
 **Issues**
 - TEP-0056: Pipelines in Pipelines. Matrix fan-out of PipelineRef. [`pipeline#10177 ↗`](https://github.com/tektoncd/pipeline/issues/10177)
@@ -25,4 +25,4 @@ Tekton maintainer by night.
 - [CNCF Slack](https://cloud-native.slack.com/)
 - [Tekton Slack](https://tektoncd.slack.com/)
 
-_Last updated: 18. December 2026_
+_Last updated: 19. December 2026_
