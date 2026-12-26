@@ -5,19 +5,19 @@ OpenShift Serverless by day.<br />
 Tekton maintainer by night.
 
 ### Activity
-📊 9162 contributions | 🤝 77 repos | 📋 61 issues | ✅ 112 PRs | 🔍 293 reviews
+📊 9176 contributions | 🤝 77 repos | 📋 63 issues | ✅ 112 PRs | 🔍 294 reviews
 
 ### Recent
 
 **Pull Requests**
-- SRVOCF-1169: Add KEDA telemetry sources research [`faas-console-plugin#350 ↗`](https://github.com/openshift/faas-console-plugin/pull/350) 🔄
-- SRVOCF-1293: Create .tmp dir for vitest on make prepare [`faas-console-plugin#340 ↗`](https://github.com/openshift/faas-console-plugin/pull/340) ✅
-- OCPBUGS-112062: fix: use native gRPC probes for CatalogSource pods [release-4.22] [`operator-framework-olm#1356 ↗`](https://github.com/openshift/operator-framework-olm/pull/1356) 🔄
+- test: tidy up e2e setup and failure output [`pipeline#11202 ↗`](https://github.com/tektoncd/pipeline/pull/11202) 🔄
+- fix: keep data of already resolved requests [`pipeline#11203 ↗`](https://github.com/tektoncd/pipeline/pull/11203) 🔄
+- fix: drop cache-operation resolver cache annotation [`pipeline#11204 ↗`](https://github.com/tektoncd/pipeline/pull/11204) 🔄
 
 **Issues**
-- TEP-0056: Pipelines in Pipelines. Matrix fan-out of PipelineRef. [`pipeline#10177 ↗`](https://github.com/tektoncd/pipeline/issues/10177)
-- config-defaults values are not validated: invalid values silently break runs or invert limits [`pipeline#11007 ↗`](https://github.com/tektoncd/pipeline/issues/11007)
-- TEP-0056: Pipelines in Pipelines. Timeout propagation to child PipelineRuns. [`pipeline#10178 ↗`](https://github.com/tektoncd/pipeline/issues/10178)
+- Caching implementation E2E Test Coverage. [`pipeline#9273 ↗`](https://github.com/tektoncd/pipeline/issues/9273)
+- Resolver cache annotations on ResolutionRequests are inaccurate [`pipeline#9272 ↗`](https://github.com/tektoncd/pipeline/issues/9272)
+- Resolver re-reconcile overwrites the resolved data of a ResolutionRequest [`pipeline#11200 ↗`](https://github.com/tektoncd/pipeline/issues/11200)
 
 ### Let's Connect
 
@@ -25,4 +25,4 @@ Tekton maintainer by night.
 - [CNCF Slack](https://cloud-native.slack.com/)
 - [Tekton Slack](https://tektoncd.slack.com/)
 
-_Last updated: 25. December 2026_
+_Last updated: 26. December 2026_
