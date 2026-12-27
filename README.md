@@ -5,7 +5,7 @@ OpenShift Serverless by day.<br />
 Tekton maintainer by night.
 
 ### Activity
-📊 9176 contributions | 🤝 77 repos | 📋 63 issues | ✅ 112 PRs | 🔍 294 reviews
+📊 9177 contributions | 🤝 77 repos | 📋 63 issues | ✅ 112 PRs | 🔍 294 reviews
 
 ### Recent
 
@@ -15,9 +15,9 @@ Tekton maintainer by night.
 - fix: drop cache-operation resolver cache annotation [`pipeline#11204 ↗`](https://github.com/tektoncd/pipeline/pull/11204) 🔄
 
 **Issues**
-- Caching implementation E2E Test Coverage. [`pipeline#9273 ↗`](https://github.com/tektoncd/pipeline/issues/9273)
-- Resolver cache annotations on ResolutionRequests are inaccurate [`pipeline#9272 ↗`](https://github.com/tektoncd/pipeline/issues/9272)
+- Resolver cache resolves twice when a flight completes between cache miss and singleflight [`pipeline#11201 ↗`](https://github.com/tektoncd/pipeline/issues/11201)
 - Resolver re-reconcile overwrites the resolved data of a ResolutionRequest [`pipeline#11200 ↗`](https://github.com/tektoncd/pipeline/issues/11200)
+- Caching implementation E2E Test Coverage. [`pipeline#9273 ↗`](https://github.com/tektoncd/pipeline/issues/9273)
 
 ### Let's Connect
 
@@ -25,4 +25,4 @@ Tekton maintainer by night.
 - [CNCF Slack](https://cloud-native.slack.com/)
 - [Tekton Slack](https://tektoncd.slack.com/)
 
-_Last updated: 26. December 2026_
+_Last updated: 27. December 2026_
